@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+hbase_venv/
+.venv/
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+.DS_Store
+
+# Generated data and outputs
+output/
+results/
